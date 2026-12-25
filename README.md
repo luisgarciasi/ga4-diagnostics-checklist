@@ -35,4 +35,8 @@ A successful HTTP response does not prove reporting or attribution. A tag firing
 
 ## Scope and status
 
-Initial documentation milestone 0.1.0. More detailed guides and Spanish translations are planned. No client data or raw diagnostic logs are published. Licensing is pending confirmation. This independent project is not affiliated with Google.
+Initial documentation milestone 0.1.0. More detailed guides and Spanish translations are planned. No client data or raw diagnostic logs are published. This independent project is not affiliated with Google.
+
+## License
+
+Original documentation is licensed under [CC BY 4.0](LICENSE). Credit Luis García · Desértica, link to the source and license, and indicate changes.
