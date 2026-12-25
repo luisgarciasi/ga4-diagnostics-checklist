@@ -19,3 +19,7 @@ Metodología independiente para profesionales de marketing, desarrollo web y age
 9. Repite las pruebas y documenta resultados y limitaciones.
 
 Proyecto independiente de Luis García · Desértica. No afiliado a Google.
+
+## Licencia
+
+La documentación original se publica bajo [CC BY 4.0](LICENSE). Reconoce la autoría de Luis García · Desértica, enlaza la fuente y la licencia e indica los cambios realizados.
