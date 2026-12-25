@@ -16,3 +16,12 @@ Record pass, fail, not tested or not applicable for each item.
 - [ ] Retest positive and negative cases and document duplicate events and limitations.
 
 Official references: [Analytics Help](https://support.google.com/analytics/), [Tag Manager Help](https://support.google.com/tagmanager/), [Google Ads Help](https://support.google.com/google-ads/).
+
+## Additional checks / Comprobaciones adicionales
+
+- [ ] Compare expected destination and actual request for each measurement path.
+- [ ] Verify debug mode and filter state before interpreting DebugView absence.
+- [ ] Record positive and negative target URLs, timestamps and duplicate request counts.
+- [ ] Distinguish current deployed version from preview; do not infer attribution from transport.
+
+Consulta [problemas conocidos](../knowledge/known-issues.md) y [flujo de diagnóstico](../workflows/diagnostic-workflow.md). Registra recepción, informes y atribución como pendientes cuando no exista evidencia.

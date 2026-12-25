@@ -35,8 +35,15 @@ A successful HTTP response does not prove reporting or attribution. A tag firing
 
 ## Scope and status
 
-Initial documentation milestone 0.1.0. More detailed guides and Spanish translations are planned. No client data or raw diagnostic logs are published. This independent project is not affiliated with Google.
+Documentation milestone 0.2.0. Expanded bilingual diagnostic resources; the skill candidate is not runtime-validated. No client data or raw diagnostic logs are published. This independent project is not affiliated with Google.
 
 ## License
 
 Original documentation is licensed under [CC BY 4.0](LICENSE). Credit Luis García · Desértica, link to the source and license, and indicate changes.
+
+## Expanded resources
+
+- [GTM](checklists/gtm.md), [Google Ads](checklists/google-ads.md), [domain migration](checklists/domain-migration.md)
+- [Diagnostic workflow](workflows/diagnostic-workflow.md), [report template](templates/diagnostic-report.md)
+- [Known issues](knowledge/known-issues.md), [domain case](case-studies/domain-migration.md), [conversion case](case-studies/conversion-tracking.md)
+- [Skill candidate](SKILL.md)

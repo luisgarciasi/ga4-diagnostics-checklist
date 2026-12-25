@@ -23,3 +23,10 @@ Proyecto independiente de Luis García · Desértica. No afiliado a Google.
 ## Licencia
 
 La documentación original se publica bajo [CC BY 4.0](LICENSE). Reconoce la autoría de Luis García · Desértica, enlaza la fuente y la licencia e indica los cambios realizados.
+
+## Recursos ampliados — 0.2.0
+
+- [GA4](checklists/ga4.md), [GTM](checklists/gtm.md), [Google Ads](checklists/google-ads.md), [migración](checklists/domain-migration.md)
+- [Flujo](workflows/diagnostic-workflow.md), [informe](templates/diagnostic-report.md), [matriz](templates/test-matrix.md)
+- [Problemas conocidos](knowledge/known-issues.md), [caso de dominio](case-studies/domain-migration.md), [caso de conversiones](case-studies/conversion-tracking.md)
+- [Skill candidata](SKILL.md), pendiente de validación en Codex.
